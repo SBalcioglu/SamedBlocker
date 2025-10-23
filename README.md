@@ -3,6 +3,17 @@
 A browser extension that blocks ads, trackers, and pop-ups. Named after myself.
 **Works with:** Chrome, Edge, Brave, Opera and other Chromium-based browsers.
 
+## Download
+
+Download the extension from GitHub:
+- Click the green "Code" button on this page and select "Download ZIP"
+- Extract the ZIP file to a location on your computer
+
+Or clone with git:
+```bash
+git clone https://github.com/SBalcioglu/SamedBlocker.git
+```
+
 ## Installation
 
 1. Open your browser and go to the extensions page:
