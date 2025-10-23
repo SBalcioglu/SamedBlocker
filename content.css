@@ -1,0 +1,59 @@
+.ad, .ads, .advert, .advertisement,
+.ad-container, .ad-banner, .ad-box,
+.sponsored, .sponsor,
+#ad, #ads, #advert {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  height: 0 !important;
+  width: 0 !important;
+  position: absolute !important;
+  left: -9999px !important;
+}
+
+[class*="google-ad"],
+[id*="google-ad"],
+[class*="doubleclick"],
+[id*="doubleclick"],
+.adsbygoogle {
+  display: none !important;
+}
+
+[data-ad],
+[data-advertisement] {
+  display: none !important;
+}
+
+.video-ad, .video-ads {
+  display: none !important;
+}
+
+.popup-ad, .overlay-ad {
+  display: none !important;
+}
+
+.native-ad, .sponsored-content {
+  display: none !important;
+}
+
+.sidebar-ad, .right-ad, .left-ad {
+  display: none !important;
+}
+
+.top-banner, .bottom-banner,
+.header-ad, .footer-ad {
+  display: none !important;
+}
+
+iframe[src*="ad"],
+iframe[src*="doubleclick"],
+iframe[src*="googlesyndication"] {
+  display: none !important;
+}
+
+div[id*="ad-"],
+div[class*="ad-"],
+div[id*="ads-"],
+div[class*="ads-"] {
+  display: none !important;
+}
