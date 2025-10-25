@@ -3,6 +3,8 @@
 A browser extension that blocks ads, trackers, and pop-ups. Named after myself.
 **Works with:** Chrome, Edge, Brave, Opera and other Chromium-based browsers.
 
+<img width="305" height="333" alt="image" src="https://github.com/user-attachments/assets/5ba3d662-673b-4034-a7e8-b693020d098f" />
+
 ## Download
 
 Download the extension from GitHub:
